@@ -1,0 +1,19 @@
+{
+  "name": "mimory",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PWA-планировщик задач с локальными напоминаниями и голосовым вводом",
+  "scripts": {
+    "dev": "vite",
+    "test": "node --test",
+    "build": "vite build && node scripts/build-sw.mjs",
+    "preview": "vite preview",
+    "check": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1",
+    "fake-indexeddb": "6.2.5",
+    "vite": "7.3.6"
+  }
+}
